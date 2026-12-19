@@ -1,7 +1,7 @@
 # <img src="resources/icon.png" alt="inetview icon" width="44" align="absmiddle" /> INetView
 [![CI & Linux Bundles](https://github.com/SomeProgInThere/INetView/actions/workflows/ci-build.yml/badge.svg)](https://github.com/SomeProgInThere/INetView/actions/workflows/ci-build.yml)
 
-A native desktop, Vivado-style interactive schematic viewer for **Yosys JSON** netlists (`write_json`), built with **Tauri v2**, **Rust**, **ELK**, and **Canvas2D**.
+A native desktop, Vivado-style interactive schematic viewer for **Yosys JSON** netlists, built with **Tauri v2**, **Rust**, **ELK**, and **Canvas2D**.
 
 ![inetview interactive schematic viewer](resources/hierarchy_example.png)
 
