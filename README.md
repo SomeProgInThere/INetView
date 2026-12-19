@@ -1,4 +1,4 @@
-# <img src="resources/icon.png" alt="inetview icon" width="44" align="absmiddle" /> inetview
+# <img src="resources/icon.png" alt="inetview icon" width="44" align="absmiddle" /> INetView
 
 A native desktop, Vivado-style interactive schematic viewer for **Yosys JSON** netlists (`write_json`), built with **Tauri v2**, **Rust**, **ELK**, and **Canvas2D**.
 
