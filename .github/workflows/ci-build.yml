@@ -63,6 +63,7 @@ jobs:
   build-linux:
     name: Build Linux Bundles
     needs: test
+    if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-22.04
 
     steps:
