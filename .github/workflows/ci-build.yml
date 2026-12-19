@@ -111,6 +111,7 @@ jobs:
         with:
           name: inetview-linux-bundles
           if-no-files-found: error
+          retention-days: 7
           path: |
             target/release/bundle/deb/*.deb
             target/release/bundle/rpm/*.rpm
