@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  /* Authentic VS Code Dark+ palette tokens */
+  --vsc-bg: #1e1e1e;
+  --vsc-sidebar: #252526;
+  --vsc-activity: #333333;
+  --vsc-menubar: #3c3c3c;
+  --vsc-tab-inactive: #2d2d2d;
+  --vsc-tab-active: #1e1e1e;
+  --vsc-input: #3c3c3c;
+  --vsc-dropdown: #252526;
+  --vsc-border: #3e3e42;
+  --vsc-border-subtle: #2b2b2b;
+  --vsc-hover: #2a2d2e;
+  --vsc-selection: #094771;
+  --vsc-selection-inactive: #37373d;
+  --vsc-accent: #007acc;
+  --vsc-focus: #007fd4;
+  --vsc-status-empty: #68217a;
+  --vsc-fg: #cccccc;
+  --vsc-fg-bright: #ffffff;
+  --vsc-fg-muted: #858585;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* 1.25x UI-only zoom via root rem scaling (16px * 1.25 = 20px).
+   The schematic <canvas> uses CSS pixels + DPR directly so it stays sharp at 1.0x native scale. */
+html {
+  font-size: 20px;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--vsc-bg);
+  color: var(--vsc-fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  line-height: 1.35;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(121, 121, 121, 0.35);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(121, 121, 121, 0.55);
+}

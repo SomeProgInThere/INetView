@@ -1,0 +1,12 @@
+{
+  "name": "inetview",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "./web/node_modules/.bin/tauri dev",
+    "build": "./web/node_modules/.bin/tauri build",
+    "build:debug": "./web/node_modules/.bin/tauri build --debug --no-bundle",
+    "test:web": "npm --prefix web test",
+    "typecheck:web": "npm --prefix web run typecheck"
+  }
+}

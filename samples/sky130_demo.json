@@ -1,0 +1,140 @@
+{
+  "creator": "Yosys 0.45 (sample Sky130 post-synthesis/powered netlist)",
+  "modules": {
+    "sky130_alu_slice": {
+      "attributes": { "top": "00000000000000000000000000000001" },
+      "ports": {
+        "clk": { "direction": "input", "bits": [2] },
+        "rst_n": { "direction": "input", "bits": [3] },
+        "en": { "direction": "input", "bits": [4] },
+        "a": { "direction": "input", "bits": [5] },
+        "b": { "direction": "input", "bits": [6] },
+        "c": { "direction": "input", "bits": [7] },
+        "sel": { "direction": "input", "bits": [8] },
+        "VPWR": { "direction": "inout", "bits": [9] },
+        "VGND": { "direction": "inout", "bits": [10] },
+        "q_out": { "direction": "output", "bits": [20] },
+        "cout": { "direction": "output", "bits": [21] }
+      },
+      "cells": {
+        "$abc$42$auto$blifparse.cc:386:parse_blif$101": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__a21oi_1",
+          "connections": {
+            "A1": [5],
+            "A2": [6],
+            "B1": [7],
+            "Y": [11],
+            "VPWR": [9],
+            "VGND": [10]
+          }
+        },
+        "$abc$42$auto$blifparse.cc:386:parse_blif$102": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__o21ai_2",
+          "connections": {
+            "A1": [11],
+            "A2": [7],
+            "B1": [5],
+            "Y": [12],
+            "VPWR": [9],
+            "VGND": [10]
+          }
+        },
+        "u_tie0": {
+          "hide_name": 0,
+          "type": "sky130_fd_sc_hd__conb_1",
+          "connections": {
+            "HI": [13],
+            "LO": [14],
+            "VPWR": [9],
+            "VGND": [10]
+          }
+        },
+        "u_fa0": {
+          "hide_name": 0,
+          "type": "sky130_fd_sc_hd__fa_1",
+          "connections": {
+            "A": [5],
+            "B": [6],
+            "CIN": [14],
+            "SUM": [15],
+            "COUT": [21],
+            "VPWR": [9],
+            "VGND": [10]
+          }
+        },
+        "u_mux0": {
+          "hide_name": 0,
+          "type": "sky130_fd_sc_hd__mux2_1",
+          "connections": {
+            "A0": [12],
+            "A1": [15],
+            "S": [8],
+            "X": [16],
+            "VPWR": [9],
+            "VGND": [10]
+          }
+        },
+        "u_icg0": {
+          "hide_name": 0,
+          "type": "sky130_fd_sc_hd__dlclkp_1",
+          "connections": {
+            "CLK": [2],
+            "GATE": [4],
+            "GCLK": [17],
+            "VPWR": [9],
+            "VGND": [10]
+          }
+        },
+        "u_edff0": {
+          "hide_name": 0,
+          "type": "sky130_fd_sc_hd__edfxtp_2",
+          "connections": {
+            "CLK": [17],
+            "D": [16],
+            "DE": [13],
+            "Q": [18],
+            "VPWR": [9],
+            "VGND": [10]
+          }
+        },
+        "u_sdff0": {
+          "hide_name": 0,
+          "type": "sky130_fd_sc_hd__sdfrtp_1",
+          "connections": {
+            "CLK": [2],
+            "D": [18],
+            "RESET_B": [3],
+            "SCD": [14],
+            "SCE": [14],
+            "Q": [20],
+            "VPWR": [9],
+            "VGND": [10]
+          }
+        }
+      },
+      "netnames": {
+        "clk": { "hide_name": 0, "bits": [2] },
+        "rst_n": { "hide_name": 0, "bits": [3] },
+        "en": { "hide_name": 0, "bits": [4] },
+        "a": { "hide_name": 0, "bits": [5] },
+        "b": { "hide_name": 0, "bits": [6] },
+        "c": { "hide_name": 0, "bits": [7] },
+        "sel": { "hide_name": 0, "bits": [8] },
+        "VPWR": { "hide_name": 0, "bits": [9] },
+        "VGND": { "hide_name": 0, "bits": [10] },
+        "n_a21oi": { "hide_name": 0, "bits": [11] },
+        "n_o21ai": { "hide_name": 0, "bits": [12] },
+        "tie_hi": { "hide_name": 0, "bits": [13] },
+        "tie_lo": { "hide_name": 0, "bits": [14] },
+        "fa_sum": { "hide_name": 0, "bits": [15] },
+        "mux_out": { "hide_name": 0, "bits": [16] },
+        "gclk": { "hide_name": 0, "bits": [17] },
+        "stage1_q": { "hide_name": 0, "bits": [18] },
+        "q_out": { "hide_name": 0, "bits": [20] },
+        "cout": { "hide_name": 0, "bits": [21] }
+      }
+    }
+  }
+}
